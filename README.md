@@ -53,3 +53,6 @@ O Conexão Pet resolve esses problemas ao reunir todas essas informações em um
 ## 2. [Requisitos do Projeto](./Requisitos.md)
 
 ## 3. [Casos de Uso](./CasosDeUso.md)
+
+## 4. Documentação dos Casos de Uso
+[Documentacao_Casos_de_Uso_Conexao_Pet.pdf](docs/Documentacao_Casos_de_Uso_Conexao_Pet.pdf).
