@@ -57,4 +57,4 @@ O Conexão Pet resolve esses problemas ao reunir todas essas informações em um
 ## 4. Documentação dos Casos de Uso
 [Documentacao_Casos_de_Uso_Conexao_Pet.pdf](docs/Documentacao_Casos_de_Uso_Conexao_Pet.pdf).
 
-## 5. [Diagrama de Classes — Modelo Conceitual](./Diagramas.md)
+## 5. [Diagrama de Classes](./Diagramas.md)
