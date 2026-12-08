@@ -49,10 +49,12 @@ O Conexão Pet resolve esses problemas ao reunir todas essas informações em um
 - Cadastro e autenticação de usuários e ONGs
 - Aprovação de ONGs e moderação de anúncios pelo administrador
 - Denúncia de anúncios impróprios
-
+  
 ## 2. [Requisitos do Projeto](./Requisitos.md)
 
 ## 3. [Casos de Uso](./CasosDeUso.md)
 
 ## 4. Documentação dos Casos de Uso
 [Documentacao_Casos_de_Uso_Conexao_Pet.pdf](docs/Documentacao_Casos_de_Uso_Conexao_Pet.pdf).
+
+## 5. [Diagrama de Classes — Modelo Conceitual](./Diagramas.md)
