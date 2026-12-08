@@ -4,13 +4,13 @@
 
 | ID | Descrição | Prioridade | Depende de |
 |---|---|---|---|
-| **RF01** | O sistema deve permitir o cadastro de usuários (nome, e-mail, telefone, cidade e senha) e a solicitação de cadastro de ONGs (nome, CNPJ, endereço, telefone, e-mail e senha), ficando a ONG com status "pendente". | Alta | — |
+| **RF01** | O sistema deve permitir o cadastro de usuários (nome, e-mail, telefone, cidade e senha) e a solicitação de cadastro de ONGs (nome, CNPJ, endereço, cidade, telefone, e-mail e senha), ficando a ONG com status "pendente". | Alta | — |
 | **RF02** | O sistema deve permitir login e logout com e-mail e senha. | Alta | RF01 |
 | **RF03** | O sistema deve permitir que o administrador aprove ou rejeite cadastros de ONGs. | Alta | RF01, RF02 |
 | **RF04** | O sistema deve permitir que ONGs aprovadas cadastrem animais para adoção com espécie, raça, sexo, porte, idade, situação de vacinação e castração e até 5 fotos. | Alta | RF03 |
 | **RF05** | O sistema deve permitir que a ONG edite, exclua ou marque como "adotado" os animais que cadastrou. | Média | RF04 |
 | **RF06** | O sistema deve permitir que qualquer visitante pesquise animais para adoção por espécie, sexo, porte, idade e cidade e visualize os detalhes e o contato da ONG. | Alta | RF04 |
-| **RF07** | O sistema deve permitir que o usuário cadastrado registre pets perdidos ou encontrados com fotos, características, data, local e forma de contato. | Alta | RF02 |
+| **RF07** | O sistema deve permitir que o usuário cadastrado registre pets perdidos ou encontrados com espécie, fotos, características, data, local e forma de contato. | Alta | RF02 |
 | **RF08** | O sistema deve permitir que qualquer visitante pesquise anúncios de perdidos e encontrados por tipo, espécie, cidade, bairro e período e visualize os detalhes e o contato do autor. | Alta | RF07 |
 | **RF09** | O sistema deve permitir que o usuário edite, exclua ou marque como "resolvido" os anúncios que publicou, na área "Meus anúncios". | Média | RF07 |
 | **RF10** | O sistema deve permitir que o administrador oculte ou exclua anúncios e bloqueie usuários ou ONGs. | Média | RF02 |
